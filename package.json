@@ -1,0 +1,20 @@
+{
+  "name": "cod-threejs-fps",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "inspect:canvas": "node scripts/inspect-canvas.mjs",
+    "generate:music": "python scripts/generate_gmicloud_music.py"
+  },
+  "dependencies": {
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.184.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}
